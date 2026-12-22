@@ -1,28 +1,49 @@
 {
 	"name": "automattic/jetpack-sync",
 	"description": "Everything needed to allow syncing to the WP.com infrastructure.",
-	"type": "jetpack-library",
 	"license": "GPL-2.0-or-later",
+	"type": "jetpack-library",
 	"require": {
 		"php": ">=7.4",
-		"automattic/jetpack-connection": "^9.24.0",
-		"automattic/jetpack-constants": "^4.0.1",
-		"automattic/jetpack-password-checker": "^0.5.5",
-		"automattic/jetpack-ip": "^0.8.1",
-		"automattic/jetpack-roles": "^4.0.1",
-		"automattic/jetpack-status": "^7.1.4"
+		"automattic/jetpack-connection": "^9.24.1-alpha",
+		"automattic/jetpack-constants": "^4.0.2-alpha",
+		"automattic/jetpack-ip": "^0.8.2-alpha",
+		"automattic/jetpack-password-checker": "^0.5.6-alpha",
+		"automattic/jetpack-roles": "^4.0.2-alpha",
+		"automattic/jetpack-status": "^7.1.5-alpha"
 	},
 	"require-dev": {
-		"yoast/phpunit-polyfills": "^4.0.0",
-		"automattic/phpunit-select-config": "^1.0.12"
+		"automattic/phpunit-select-config": "^1.0.13-alpha",
+		"yoast/phpunit-polyfills": "^4.0.0"
 	},
 	"suggest": {
 		"automattic/jetpack-autoloader": "Allow for better interoperability with other plugins that use this package."
 	},
+	"minimum-stability": "dev",
+	"prefer-stable": true,
 	"autoload": {
 		"classmap": [
 			"src/"
 		]
+	},
+	"extra": {
+		"branch-alias": {
+			"dev-trunk": "5.9.x-dev"
+		},
+		"changelogger": {
+			"link-template": "https://github.com/Automattic/jetpack-sync/compare/v${old}...v${new}"
+		},
+		"dependencies": {
+			"test-only": [
+				"packages/search",
+				"packages/waf"
+			]
+		},
+		"mirror-repo": "Automattic/jetpack-sync",
+		"textdomain": "jetpack-sync",
+		"version-constants": {
+			"::PACKAGE_VERSION": "src/class-package-version.php"
+		}
 	},
 	"scripts": {
 		"phpunit": [
@@ -30,26 +51,5 @@
 		],
 		"test-php": "@composer phpunit",
 		"test-php-coverage": "php -dpcov.directory=. ./vendor/bin/phpunit-select-config phpunit.#.xml.dist --coverage-php \"$COVERAGE_DIR/php.cov\""
-	},
-	"minimum-stability": "dev",
-	"prefer-stable": true,
-	"extra": {
-		"mirror-repo": "Automattic/jetpack-sync",
-		"textdomain": "jetpack-sync",
-		"version-constants": {
-			"::PACKAGE_VERSION": "src/class-package-version.php"
-		},
-		"changelogger": {
-			"link-template": "https://github.com/Automattic/jetpack-sync/compare/v${old}...v${new}"
-		},
-		"branch-alias": {
-			"dev-trunk": "5.9.x-dev"
-		},
-		"dependencies": {
-			"test-only": [
-				"packages/search",
-				"packages/waf"
-			]
-		}
 	}
 }
