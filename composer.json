@@ -5,15 +5,15 @@
 	"type": "jetpack-library",
 	"require": {
 		"php": ">=7.4",
-		"automattic/jetpack-connection": "^9.25.0-alpha",
-		"automattic/jetpack-constants": "^4.0.2-alpha",
-		"automattic/jetpack-ip": "^0.8.2-alpha",
-		"automattic/jetpack-password-checker": "^0.5.6-alpha",
-		"automattic/jetpack-roles": "^4.0.2-alpha",
-		"automattic/jetpack-status": "^7.1.5-alpha"
+		"automattic/jetpack-connection": "^9.25.0",
+		"automattic/jetpack-constants": "^4.0.2",
+		"automattic/jetpack-ip": "^0.8.2",
+		"automattic/jetpack-password-checker": "^0.5.6",
+		"automattic/jetpack-roles": "^4.0.2",
+		"automattic/jetpack-status": "^7.1.5"
 	},
 	"require-dev": {
-		"automattic/phpunit-select-config": "^1.0.13-alpha",
+		"automattic/phpunit-select-config": "^1.0.13",
 		"yoast/phpunit-polyfills": "^4.0.0"
 	},
 	"suggest": {
