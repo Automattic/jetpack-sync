@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [5.9.5-alpha] - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Added
+- Sync the Premium Analytics AI tab setting.
+
 ## [5.9.4] - 2026-12-28
 ### Added
 - Sync the confirmed custom newsletter reply-to address. [#55824]
@@ -1974,6 +1981,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Packages: Move sync to a classmapped package
 
+[5.9.5-alpha]: https://github.com/Automattic/jetpack-sync/compare/v5.9.4...v5.9.5-alpha
 [5.9.4]: https://github.com/Automattic/jetpack-sync/compare/v5.9.3...v5.9.4
 [5.9.3]: https://github.com/Automattic/jetpack-sync/compare/v5.9.2...v5.9.3
 [5.9.2]: https://github.com/Automattic/jetpack-sync/compare/v5.9.1...v5.9.2
