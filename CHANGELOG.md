@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Added
 - Sync the Premium Analytics AI tab setting.
+- Sync the setting that controls whether visitors are invited to subscribe to the person who shared a post.
 
 ## [5.9.4] - 2026-12-28
 ### Added
